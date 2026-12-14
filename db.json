@@ -1,0 +1,133 @@
+{
+    "perguntas": [
+        {
+            "id": "1",
+            "pergunta": "Quem pode usar o ÁgoraHub?",
+            "resposta": "Estudantes do IFAL com e-mail institucional, do domínio @aluno.ifal.edu.br."
+        },
+        {
+            "id": "2",
+            "pergunta": "Por que o cadastro exige o e-mail institucional?",
+            "resposta": "O ÁgoraHub é feito para estudantes do IFAL, por isso só aceita e-mails @aluno.ifal.edu.br. Depois do cadastro, você confirma o e-mail pelo link enviado e só então consegue entrar no app."
+        },
+        {
+            "id": "3",
+            "pergunta": "Quem vê os meus dados?",
+            "resposta": "Seu nome, seu curso e seus interesses são vistos pelos outros estudantes no app. Seu e-mail institucional só é visto por você e pelo responsável por um projeto do qual você é membro."
+        },
+        {
+            "id": "4",
+            "pergunta": "Quando o meu e-mail é compartilhado?",
+            "resposta": "Só quando você pede para participar de um projeto e o responsável aceita a solicitação. Antes de enviar a solicitação, o app mostra um aviso para você confirmar. Depois do aceite, o contato acontece fora do app."
+        },
+        {
+            "id": "5",
+            "pergunta": "Quantos interesses posso escolher?",
+            "resposta": "De 3 a 5, escolhidos na lista de interesses do app. Você pode alterar a escolha depois."
+        },
+        {
+            "id": "6",
+            "pergunta": "Por que uma oportunidade sumiu do Mural de Oportunidades?",
+            "resposta": "O Mural só mostra oportunidades dentro do prazo. Cada uma fica visível até as 23h59 do último dia do prazo."
+        },
+        {
+            "id": "7",
+            "pergunta": "Posso publicar uma oportunidade?",
+            "resposta": "Não. As oportunidades são cadastradas pela Equipe ÁgoraHub."
+        },
+        {
+            "id": "8",
+            "pergunta": "Como peço a correção ou a exclusão dos meus dados?",
+            "resposta": "A correção é feita pelo Editar perfil. Para pedir a exclusão, use o e-mail da Equipe ÁgoraHub, mostrado na tela Privacidade e dados."
+        }
+    ],
+    "calendario": [
+        {
+            "id": "1",
+            "data": "16/12/2026",
+            "evento": "Término do semestre 2026.2"
+        },
+        {
+            "id": "2",
+            "data": "17/12/2026",
+            "evento": "Provas finais e recuperação final (até 22/12)"
+        },
+        {
+            "id": "3",
+            "data": "24/12/2026",
+            "evento": "Ponto facultativo"
+        },
+        {
+            "id": "4",
+            "data": "25/12/2026",
+            "evento": "Natal – feriado"
+        },
+        {
+            "id": "5",
+            "data": "28/12/2026",
+            "evento": "Sem atividade (até 30/12)"
+        },
+        {
+            "id": "6",
+            "data": "31/12/2026",
+            "evento": "Ponto facultativo"
+        },
+        {
+            "id": "7",
+            "data": "01/01/2027",
+            "evento": "Confraternização Universal – feriado"
+        },
+        {
+            "id": "8",
+            "data": "02/01/2027",
+            "evento": "Férias (até 31/01)"
+        },
+        {
+            "id": "9",
+            "data": "08/02/2027",
+            "evento": "Carnaval – ponto facultativo (até 09/02)"
+        },
+        {
+            "id": "10",
+            "data": "10/02/2027",
+            "evento": "Cinzas – ponto facultativo até as 14h"
+        },
+        {
+            "id": "11",
+            "data": "11/02/2027",
+            "evento": "Início do ano letivo 2027"
+        }
+    ],
+    "equipe": [
+        {
+            "id": "1",
+            "nome": "Fernanda Tenório",
+            "foto": "https://raw.githubusercontent.com/frnnd95/agorahub-api/main/fotos/fernanda.jpg",
+            "papel": "Scrum master e dev mobile"
+        },
+        {
+            "id": "2",
+            "nome": "Jhully Walkyria",
+            "foto": "https://raw.githubusercontent.com/frnnd95/agorahub-api/main/fotos/jhully.jpg",
+            "papel": "Dev mobile"
+        },
+        {
+            "id": "3",
+            "nome": "Jousiclécia Almeida",
+            "foto": "https://raw.githubusercontent.com/frnnd95/agorahub-api/main/fotos/jousiclecia.jpg",
+            "papel": "Testes de acessibilidade"
+        },
+        {
+            "id": "4",
+            "nome": "Lucas Correia",
+            "foto": "https://raw.githubusercontent.com/frnnd95/agorahub-api/main/fotos/lucas.jpg",
+            "papel": "Code reviewer"
+        },
+        {
+            "id": "5",
+            "nome": "Samuel Cassiano",
+            "foto": "https://raw.githubusercontent.com/frnnd95/agorahub-api/main/fotos/samuel.jpg",
+            "papel": "PO e dev mobile"
+        }
+    ]
+}
